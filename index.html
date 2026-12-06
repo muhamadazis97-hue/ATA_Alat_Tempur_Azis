@@ -25,6 +25,44 @@ body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;fi
 .info{min-width:0;flex:1}.info h3{margin:0 0 7px;font-size:17px;color:#1b426c}.info p{margin:0;color:#71869d;font-size:12px;line-height:1.55}.open{display:inline-flex;align-items:center;gap:7px;margin-top:13px;color:#126bc4;text-decoration:none;font-size:12px;font-weight:800}.open svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2}
 footer{text-align:center;color:#8a9db2;font-size:11px;padding:34px 0 0}footer b{color:#5c7fa4}
 @media(max-width:650px){.wrap{width:min(100% - 24px,520px);padding-top:12px}.topbar{padding:11px 12px;border-radius:19px}.brand img{width:52px;height:52px}.brandtext strong{font-size:16px}.brandtext span{font-size:9px;letter-spacing:1.3px}.school{gap:7px}.school img{width:43px;height:43px}.school b{font-size:10px}.school small{font-size:9px}.hero{padding:38px 8px 25px}.hero p{font-size:13px}.grid{grid-template-columns:1fr;gap:12px}.app{min-height:132px;padding:18px;gap:14px;border-radius:21px}.appicon{width:56px;height:56px;flex-basis:56px;border-radius:17px}.info h3{font-size:16px}.sectionhead{margin-top:10px}}
+/* Optimasi tablet/iPad: seluruh dashboard terlihat dalam satu viewport */
+@media (min-width:700px) and (max-width:1200px){
+  .wrap{width:calc(100% - 40px);padding:14px 0 12px}
+  .topbar{padding:9px 14px;border-radius:18px;gap:12px}
+  .brand{gap:9px}.brand img{width:48px;height:48px}
+  .brandtext strong{font-size:16px}.brandtext span{font-size:9px;letter-spacing:1.2px}
+  .school{gap:8px}.school img{width:40px;height:40px}
+  .school b{font-size:10px}.school small{font-size:9px}
+  .hero{padding:clamp(12px,2.4vh,22px) 10px clamp(10px,2vh,18px)}
+  .eyebrow{padding:6px 11px;font-size:9px;letter-spacing:1.1px}
+  .hero h1{font-size:clamp(27px,3.8vw,38px);margin:10px 0 7px;line-height:1.04;letter-spacing:-1px}
+  .hero p{font-size:12px;line-height:1.45;max-width:540px}
+  .sectionhead{margin:8px 2px 10px}
+  .sectionhead h2{font-size:15px}.sectionhead span{font-size:10px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .app{min-height:clamp(104px,15vh,126px);padding:14px;gap:12px;border-radius:19px}
+  .appicon{width:50px;height:50px;flex-basis:50px;border-radius:15px}
+  .appicon svg{width:26px;height:26px}
+  .info h3{font-size:15px;margin-bottom:5px}
+  .info p{font-size:10.5px;line-height:1.4}
+  .open{font-size:10.5px;margin-top:8px;gap:5px}
+  footer{font-size:9px;padding:12px 0 0}
+}
+/* iPad landscape: manfaatkan lebar layar dan rapatkan jarak vertikal */
+@media (min-width:900px) and (max-width:1200px) and (orientation:landscape){
+  .wrap{padding-top:10px;padding-bottom:8px}
+  .hero{padding-top:10px;padding-bottom:9px}
+  .hero h1{font-size:30px;margin:7px 0 5px}
+  .grid{gap:10px}
+  .app{min-height:108px;padding:12px}
+  footer{padding-top:8px}
+}
+/* iPad portrait: dua kolom agar empat aplikasi tetap terlihat sekaligus */
+@media (min-width:700px) and (max-width:900px) and (orientation:portrait){
+  .wrap{width:calc(100% - 32px);padding-top:14px}
+  .hero{padding-top:22px;padding-bottom:16px}
+  .app{min-height:118px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
